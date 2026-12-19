@@ -14,6 +14,30 @@
       {
         "namespace": "minecraft",
         "path": "loot_table"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "structure"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "sulfur_cube_archetype"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "tags"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "villager_trade"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "worldgen"
       }
     ]
   }
